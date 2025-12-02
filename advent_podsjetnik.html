@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8">
+  <title>Adventski duhovni podsjetnik</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(circle at top, #4b2c72, #120718);
+      color: #f4f4f8;
+    }
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 1.5rem;
+    }
+    h1, h2, h3 {
+      text-align: center;
+    }
+    h1 {
+      margin-top: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    .card {
+      background: rgba(10, 8, 20, 0.9);
+      border-radius: 16px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 1.5rem;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    label {
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+    select, button {
+      width: 100%;
+      padding: 0.6rem 0.8rem;
+      border-radius: 999px;
+      border: none;
+      margin-bottom: 0.9rem;
+      font-size: 0.95rem;
+    }
+    select {
+      background: #221433;
+      color: #f4f4f8;
+    }
+    button {
+      background: linear-gradient(135deg, #f2c94c, #f2994a);
+      color: #1a1025;
+      font-weight: 700;
+      cursor: pointer;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+    }
+    button:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 7px 18px rgba(0, 0, 0, 0.4);
+    }
+    button:active {
+      transform: translateY(0);
+      box-shadow: none;
+    }
+    .message-box {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 14px;
+      padding: 0.9rem 1rem;
+      margin-top: 0.5rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .tagline {
+      text-align: center;
+      font-size: 0.9rem;
+      opacity: 0.85;
+      margin-bottom: 1rem;
+    }
+    .bible-ref {
+      margin-top: 0.6rem;
+      font-size: 0.9rem;
+      opacity: 0.9;
+    }
+    .bible-ref a {
+      color: #f2c94c;
+      text-decoration: none;
+    }
+    .bible-ref a:hover {
+      text-decoration: underline;
+    }
+    .message-title {
+      font-weight: 700;
+      margin-bottom: 0.35rem;
+    }
+    .message-text {
+      margin: 0.25rem 0;
+    }
+    .tracker-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 0.8rem;
+      margin-top: 0.8rem;
+    }
+    .tracker-card {
+      background: rgba(255, 255, 255, 0.04);
+      border-radius: 12px;
+      padding: 0.6rem 0.7rem;
+      font-size: 0.85rem;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+    }
+    .tracker-title {
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+      font-size: 0.9rem;
+    }
+    .day-row {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      margin-bottom: 0.2rem;
+    }
+    .day-row label {
+      margin: 0;
+      font-weight: 400;
+      font-size: 0.82rem;
+    }
+    .legend {
+      font-size: 0.8rem;
+      opacity: 0.8;
+      margin-top: 0.4rem;
+    }
+    .reset-btn {
+      margin-top: 0.6rem;
+      background: transparent;
+      border-radius: 999px;
+      border: 1px solid rgba(242, 201, 76, 0.6);
+      color: #f4f4f8;
+      font-size: 0.8rem;
+      padding: 0.4rem 0.7rem;
+      width: auto;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      opacity: 0.7;
+      margin-top: 1.5rem;
+      padding-bottom: 0.7rem;
+    }
+    @media (max-width: 600px) {
+      .card {
+        padding: 1rem 1.05rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Adventski duhovni podsjetnik</h1>
+    <p class="tagline">Za svaki dan Došašća: poruka, Božja riječ i mali korak bliže Kristu.</p>
+
+    <!-- KATEGORIJE I DUHOVNE PORUKE -->
+    <div class="card">
+      <h2>Dnevna duhovna poruka</h2>
+      <label for="category">Odaberi kategoriju:</label>
+      <select id="category">
+        <option value="nada">Nada</option>
+        <option value="obracenje">Obraćenje</option>
+        <option value="radost">Radost</option>
+        <option value="ljubav">Ljubav</option>
+        <option value="oprost">Oprost i ozdravljenje</option>
+      </select>
+      <button id="showMessageBtn">Prikaži poruku dana</button>
+
+      <div id="messageBox" class="message-box" style="display:none;">
+        <div class="message-title" id="messageTitle"></div>
+        <div class="message-text" id="messageText"></div>
+        <div class="bible-ref" id="bibleRef"></div>
+      </div>
+    </div>
+
+    <!-- ZORNICE TRACKER -->
+    <div class="card">
+      <h2>Zornice – moj adventski izazov</h2>
+      <p style="font-size:0.9rem; opacity:0.9;">
+        Ovdje možeš bilježiti na koje si zornice otišao/la.<br>
+        Polja se spremaju u tvoj preglednik – ostaju i kad zatvoriš stranicu.
+      </p>
+
+      <div class="tracker-grid" id="trackerGrid">
+        <!-- Popunjavamo JS-om -->
+      </div>
+
+      <button class="reset-btn" id="resetTrackerBtn">Obriši sve oznake</button>
+      <div class="legend">
+        ✔ označi kad si bio/la na zornici određeni dan. Pokušaj vidjeti koliko svjetla se skupilo do Božića.
+      </div>
+    </div>
+
+    <footer>
+      “Pripravite put Gospodinu, poravnajte mu staze.” (usp. Mk 1,3)
+    </footer>
+  </div>
+
+  <script>
+    // Duhovne poruke po kategorijama
+    const messages = {
+      nada: [
+        {
+          title: "Nada koja ne razočarava",
+          text: "Bog vidi tvoju borbu. I kad ti ne vidiš izlaz, On već priprema put.",
+          verse: "“Ja znam svoje naume koje snujem o vama – naume mira, a ne nesreće.” (Jr 29,11)",
+          link: "https://biblija.ks.hr/jr/29"
+        },
+        {
+          title: "Bog ima plan",
+          text: "Nisi slučajan. Tvoj život ima smisao, čak i kad ti se čini drugačije.",
+          verse: "“Sve ide na dobro onima koji ljube Boga.” (Rim 8,28)",
+          link: "https://biblija.ks.hr/rim/8"
+        },
+        {
+          title: "Nada usred umora",
+          text: "Kad si umoran, ne odustaj – tada te Bog posebno nosi.",
+          verse: "“Oni što se u Gospodina uzdaju snagu obnavljaju.” (Iz 40,31)",
+          link: "https://biblija.ks.hr/iz/40"
+        }
+      ],
+      obracenje: [
+        {
+          title: "Vrijeme za novi početak",
+          text: "Obraćenje nije kazna, nego poziv da živiš slobodnije i punije.",
+          verse: "“Obratite se i vjerujte evanđelju!” (Mk 1,15)",
+          link: "https://biblija.ks.hr/mk/1"
+        },
+        {
+          title: "Ne boj se promjene",
+          text: "Bog ne traži savršenstvo, nego iskren korak prema Njemu.",
+          verse: "“Dajte mi novo srce i nov duh udahnut ću u vas.” (Ez 36,26)",
+          link: "https://biblija.ks.hr/ez/36"
+        },
+        {
+          title: "On te prima natrag",
+          text: "Uvijek se možeš vratiti Ocu, ma koliko puta pao.",
+          verse: "Prisjeti se izgubljenog sina – Otac trči njemu ususret. (Lk 15)",
+          link: "https://biblija.ks.hr/lk/15"
+        }
+      ],
+      radost: [
+        {
+          title: "Radost koja ne ovisi o okolnostima",
+          text: "Prava radost nije glasna – često je tiha, ali duboka.",
+          verse: "“Radujte se u Gospodinu uvijek!” (Fil 4,4)",
+          link: "https://biblija.ks.hr/fil/4"
+        },
+        {
+          title: "Bog se raduje tebi",
+          text: "Nisi Bogu teret – ti si razlog Njegove radosti.",
+          verse: "“On će se radovati nad tobom radošću.” (Sef 3,17)",
+          link: "https://biblija.ks.hr/so/3"
+        },
+        {
+          title: "Radost darivanja",
+          text: "Kad daruješ sebe, tvoja radost se umnožava.",
+          verse: "“Blaženije je davati nego primati.” (Dj 20,35)",
+          link: "https://biblija.ks.hr/dj/20"
+        }
+      ],
+      ljubav: [
+        {
+          title: "Biti mali dar",
+          text: "Ljubav nije samo osjećaj – to su mali, konkretni koraci svaki dan.",
+          verse: "“U ljubavi služite jedni drugima.” (Gal 5,13)",
+          link: "https://biblija.ks.hr/gal/5"
+        },
+        {
+          title: "Ljubav koja ostaje",
+          text: "Sve može proći, ali ljubav nikad ne prestaje.",
+          verse: "“Ljubav nikad ne prestaje.” (1 Kor 13,8)",
+          link: "https://biblija.ks.hr/1kor/13"
+        },
+        {
+          title: "Ljubav početak i kraj",
+          text: "Ako ne znaš što učiniti – izaberi ono što je ljubav.",
+          verse: "“Sve neka među vama bude u ljubavi.” (1 Kor 16,14)",
+          link: "https://biblija.ks.hr/1kor/16"
+        }
+      ],
+      oprost: [
+        {
+          title: "Oprost oslobađa tebe",
+          text: "Kad opraštaš, ne kažeš da je zlo bilo dobro – nego da više nema vlast nad tobom.",
+          verse: "“Oprosti nam duge naše kako i mi otpuštamo.” (Mt 6,12)",
+          link: "https://biblija.ks.hr/mt/6"
+        },
+        {
+          title: "Isus nosi tvoje rane",
+          text: "Ne moraš nositi sve sam. Isus zna tvoju bol bolje od tebe.",
+          verse: "“On je naše boli ponio.” (Iz 53,4)",
+          link: "https://biblija.ks.hr/iz/53"
+        },
+        {
+          title: "Korak prema unutarnjem miru",
+          text: "Možda ne možeš zaboraviti, ali možeš početi puštati u Božje ruke.",
+          verse: "“Dođite k meni svi koji ste umorni i opterećeni.” (Mt 11,28)",
+          link: "https://biblija.ks.hr/mt/11"
+        }
+      ]
+    };
+
+    const categorySelect = document.getElementById("category");
+    const showMessageBtn = document.getElementById("showMessageBtn");
+    const messageBox = document.getElementById("messageBox");
+    const messageTitle = document.getElementById("messageTitle");
+    const messageText = document.getElementById("messageText");
+    const bibleRef = document.getElementById("bibleRef");
+
+    showMessageBtn.addEventListener("click", () => {
+      const category = categorySelect.value;
+      const categoryMessages = messages[category];
+      const randomIndex = Math.floor(Math.random() * categoryMessages.length);
+      const msg = categoryMessages[randomIndex];
+
+      messageTitle.textContent = msg.title;
+      messageText.textContent = msg.text;
+      bibleRef.innerHTML = `${msg.verse} <br><a href="${msg.link}" target="_blank" rel="noopener noreferrer">Otvori u digitalnoj Bibliji</a>`;
+
+      messageBox.style.display = "block";
+    });
+
+    // ZORNICE TRACKER
+    const trackerGrid = document.getElementById("trackerGrid");
+
+    const weeks = [
+      "1. tjedan Došašća",
+      "2. tjedan Došašća",
+      "3. tjedan Došašća",
+      "4. tjedan Došašća"
+    ];
+
+    const days = ["Pon", "Uto", "Sri", "Čet", "Pet", "Sub", "Ned"];
+
+    function loadTracker() {
+      weeks.forEach((weekLabel, wIndex) => {
+        const weekCard = document.createElement("div");
+        weekCard.className = "tracker-card";
+
+        const title = document.createElement("div");
+        title.className = "tracker-title";
+        title.textContent = weekLabel;
+        weekCard.appendChild(title);
+
+        days.forEach((dayLabel, dIndex) => {
+          const row = document.createElement("div");
+          row.className = "day-row";
+
+          const checkbox = document.createElement("input");
+          checkbox.type = "checkbox";
+          const key = `zornice_week${wIndex + 1}_day${dIndex + 1}`;
+          checkbox.checked = localStorage.getItem(key) == "true";
+
+          checkbox.addEventListener("change", () => {
+            localStorage.setItem(key, checkbox.checked ? "true" : "false");
+          });
+
+          const label = document.createElement("label");
+          label.textContent = dayLabel;
+
+          row.appendChild(checkbox);
+          row.appendChild(label);
+          weekCard.appendChild(row);
+        });
+
+        trackerGrid.appendChild(weekCard);
+      });
+    }
+
+    loadTracker();
+
+    const resetBtn = document.getElementById("resetTrackerBtn");
+    resetBtn.addEventListener("click", () => {
+      if (!confirm("Želiš li sigurno obrisati sve oznake za zornice?")) return;
+      weeks.forEach((w, wIndex) => {
+        days.forEach((d, dIndex) => {
+          const key = `zornice_week${wIndex + 1}_day${dIndex + 1}`;
+          localStorage.removeItem(key);
+        });
+      });
+      trackerGrid.innerHTML = "";
+      loadTracker();
+    });
+  </script>
+</body>
+</html>
