@@ -7,7 +7,10 @@ const days = [
     "Isuse, vjerujem da ćeš ponovno doći. Probudi moju vjeru i nauči me živjeti današnji dan u tvojoj prisutnosti. Daj da te ne propustim susresti u ljudima oko sebe.",
     "Prije prvog otvaranja društvenih mreža odvoji pet minuta za molitvu.",
     "Što mi najčešće odvlači pozornost od Boga?",
-    "https://biblija.ks.hr/evandelje-po-marku/13"
+    "https://biblija.ks.hr/evandelje-po-marku/13",
+    "I. nedjelja došašća",
+    "https://hilp.hr/liturgija-dana/nedjelja-29-11-2026/",
+    "Kome gospodar povjerava posao? Što traži od vratara?"
   ],
   [
     "Pozvan po imenu",
@@ -17,7 +20,10 @@ const days = [
     "Gospodine, ti poznaješ moje darove i strahove. Pomozi mi čuti tvoj glas u svakodnevici i slijediti te bez pretvaranja.",
     "Izmoli Očenaš za svoju budućnost i osobe koje ti pomažu otkriti poziv.",
     "Što bih morao ostaviti da slobodnije slijedim Krista?",
-    "https://biblija.ks.hr/evandelje-po-mateju/4"
+    "https://biblija.ks.hr/evandelje-po-mateju/4",
+    "Sv. Andrija, apostol · blagdan",
+    "https://hilp.hr/liturgija-dana/ponedjeljak-30-11-2026/",
+    "Što Andrija i Petar čine nakon Isusova poziva?"
   ],
   [
     "Dar malih",
@@ -27,7 +33,10 @@ const days = [
     "Oče, hvala ti što mi se želiš približiti. Daj mi poniznosti da učim i srca koje ti vjeruje čak i kad ne razumije sve.",
     "Pročitaj današnji odlomak i zadrži se na jednoj rečenici.",
     "Mogu li pred Bogom priznati što ne razumijem?",
-    "https://biblija.ks.hr/evandelje-po-luki/10"
+    "https://biblija.ks.hr/evandelje-po-luki/10",
+    "I. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/utorak-1-12-2026/",
+    "Komu se Otac objavljuje prema Isusovim riječima?"
   ],
   [
     "Bog vidi glad",
@@ -37,7 +46,10 @@ const days = [
     "Isuse, hvala ti što vidiš ljudske potrebe. Nauči me primati tvoj dar i dijeliti ono što imam.",
     "Podijeli užinu s nekim ili se raspitaj kako pomoći Caritasu.",
     "Koga kraj sebe previđam?",
-    "https://biblija.ks.hr/evandelje-po-mateju/15"
+    "https://biblija.ks.hr/evandelje-po-mateju/15",
+    "I. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/srijeda-2-12-2026/",
+    "Što Isus najprije primjećuje kod mnoštva?"
   ],
   [
     "Kuća na stijeni",
@@ -47,7 +59,10 @@ const days = [
     "Gospodine, neka tvoja riječ oblikuje moje odluke. Daj mi postojanosti kad je lakše popustiti.",
     "Izvrši obvezu koju si obećao, iako ti se ne da.",
     "Na čemu gradim svoju sigurnost?",
-    "https://biblija.ks.hr/evandelje-po-mateju/7"
+    "https://biblija.ks.hr/evandelje-po-mateju/7",
+    "Sv. Franjo Ksaverski · spomendan",
+    "https://hilp.hr/liturgija-dana/cetvrtak-3-12-2026/",
+    "Po čemu se razlikuju dva graditelja?"
   ],
   [
     "Vidi me",
@@ -57,17 +72,23 @@ const days = [
     "Isuse, Sine Davidov, smiluj mi se. Otvori mi oči za tvoju prisutnost i pomozi mi ostati uz tebe.",
     "U tišini reci Isusu jednu stvar koja te stvarno muči.",
     "Za što danas želim moliti?",
-    "https://biblija.ks.hr/evandelje-po-mateju/9"
+    "https://biblija.ks.hr/evandelje-po-mateju/9",
+    "I. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/petak-4-12-2026/",
+    "Što slijepci traže od Isusa i kako mu odgovaraju?"
   ],
   [
     "Poslani",
-    "Mt 9,35–10,1.5a.6–8",
+    "Mt 9,35–38; 10,1.6–8",
     "Isus vidi umorno mnoštvo i šalje učenike naviještati blizinu kraljevstva.",
     "Isusovo sažaljenje prelazi u konkretno djelovanje. On zove i nas da budemo blizu ljudima koji su umorni ili zanemareni. Ne moraš biti njihov spasitelj; dovoljno je da ne prođeš ravnodušno.",
     "Isuse, učini me pažljivim prema onima koje drugi ne vide. Daj mi mudrosti da pomognem bez nametanja.",
     "Ponudi pomoć nekome tko teško svladava gradivo.",
     "Tko u mom okruženju treba blizinu?",
-    "https://biblija.ks.hr/evandelje-po-mateju/9"
+    "https://biblija.ks.hr/evandelje-po-mateju/9",
+    "I. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/subota-5-12-2026/",
+    "Što Isus osjeća prema mnoštvu i što povjerava učenicima?"
   ],
   [
     "Pripravite put",
@@ -77,7 +98,10 @@ const days = [
     "Gospodine, pokaži mi što me udaljava od tebe. Daj mi snage priznati pogrešku i otvoriti srce tvojoj milosti.",
     "Učini dobro djelo u skrovitosti, bez objavljivanja.",
     "Koju bih prepreku mogao ukloniti s puta prema Kristu?",
-    "https://biblija.ks.hr/evandelje-po-marku/1"
+    "https://biblija.ks.hr/evandelje-po-marku/1",
+    "II. nedjelja došašća",
+    "https://hilp.hr/liturgija-dana/nedjelja-6-12-2026/",
+    "Kako Ivan opisuje onoga koji dolazi poslije njega?"
   ],
   [
     "Nositi drugoga",
@@ -87,7 +111,10 @@ const days = [
     "Isuse, hvala ti za ljude koji me nose kad ne mogu sam. Daruj mi milosrdno srce i hrabrost zatražiti pomoć.",
     "Pomoli se za prijatelja koji prolazi kroz teško razdoblje.",
     "Kome bih mogao vjerovati kad mi je teško?",
-    "https://biblija.ks.hr/evandelje-po-luki/5"
+    "https://biblija.ks.hr/evandelje-po-luki/5",
+    "Sv. Ambrozije · spomendan",
+    "https://hilp.hr/liturgija-dana/ponedjeljak-7-12-2026/",
+    "Što čine prijatelji uzetoga? Što Isus prvo govori?"
   ],
   [
     "Marijino da",
@@ -97,7 +124,10 @@ const days = [
     "Marijo, moli za mene da otvorim srce Božjoj milosti. Isuse, nauči me izgovoriti svoje da i kada ne znam što slijedi.",
     "Izmoli Zdravomariju i razmisli o jednoj odluci koju trebaš donijeti.",
     "U čemu mi je teško pouzdati se u Boga?",
-    "https://biblija.ks.hr/evandelje-po-luki/1"
+    "https://biblija.ks.hr/evandelje-po-luki/1",
+    "Bezgrješno začeće BDM · svetkovina",
+    "https://hilp.hr/liturgija-dana/utorak-8-12-2026/",
+    "Kako Marija odgovara anđelu?"
   ],
   [
     "Odahni",
@@ -107,7 +137,10 @@ const days = [
     "Isuse, donosim ti ono što me pritišće. Nauči me prihvaćati tvoju blizinu i pomoć ljudi kojima mogu vjerovati.",
     "Odvoji tri minute za tišinu i, ako ti treba, razgovaraj s pouzdanom osobom.",
     "Što danas želim predati Kristu?",
-    "https://biblija.ks.hr/evandelje-po-mateju/11"
+    "https://biblija.ks.hr/evandelje-po-mateju/11",
+    "II. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/srijeda-9-12-2026/",
+    "Što Isus obećava umornima koji mu dođu?"
   ],
   [
     "Glas u pustinji",
@@ -117,7 +150,10 @@ const days = [
     "Isuse, oslobodi me potrebe da se svima svidim. Daj mi hrabrosti i blagosti u istini.",
     "Danas odbij sudjelovati u ogovaranju ili ponižavanju.",
     "Čijeg se mišljenja previše bojim?",
-    "https://biblija.ks.hr/evandelje-po-mateju/11"
+    "https://biblija.ks.hr/evandelje-po-mateju/11",
+    "II. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/cetvrtak-10-12-2026/",
+    "Kako Isus govori o Ivanu?"
   ],
   [
     "Otvoreno srce",
@@ -127,7 +163,10 @@ const days = [
     "Gospodine, primi moje sumnje. Daj mi iskrenosti da tražim istinu i otvorenosti da čujem odgovor.",
     "Postavi jedno stvarno pitanje o vjeri osobi kojoj vjeruješ.",
     "Što bih htio razumjeti o Bogu?",
-    "https://biblija.ks.hr/evandelje-po-mateju/11"
+    "https://biblija.ks.hr/evandelje-po-mateju/11",
+    "II. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/petak-11-12-2026/",
+    "Kako se ljudi odnose prema Ivanu i prema Isusu?"
   ],
   [
     "Zahvalno srce",
@@ -137,7 +176,10 @@ const days = [
     "Gospodine, hvala ti za dobro koje često ne primjećujem. Nauči me prepoznati tvoje darove i biti zahvalan i u teškim danima.",
     "Zahvali Bogu za tri konkretna dara i osobi koja ti je danas pomogla.",
     "Koji Božji dar najčešće uzimam zdravo za gotovo?",
-    "https://biblija.ks.hr/evandelje-po-luki/17"
+    "https://biblija.ks.hr/evandelje-po-luki/17",
+    "Zimske kvatre",
+    "https://hilp.hr/liturgija-dana/subota-12-12-2026/",
+    "Što Samarijanac čini nakon ozdravljenja?"
   ],
   [
     "Svjedok svjetla",
@@ -147,7 +189,10 @@ const days = [
     "Isuse, ti si svjetlo i onda kad ga ne vidim. Daruj mi nadu i učini me svjedokom tvoje blizine.",
     "U dogovoru s obitelji daruj nešto korisno ili pomozi osobi u potrebi.",
     "Kako mogu biti svjedok svjetla bez nametanja?",
-    "https://biblija.ks.hr/evandelje-po-ivanu/1"
+    "https://biblija.ks.hr/evandelje-po-ivanu/1",
+    "III. nedjelja došašća · Gaudete",
+    "https://hilp.hr/zivo-vrelo/otajstvo-i-zbilja/aktualno-otajstvo-i-zbilja/treca-nedjelja-dosasca-2/",
+    "Kako Ivan objašnjava svoje poslanje?"
   ],
   [
     "Tražiti istinu",
@@ -157,7 +202,10 @@ const days = [
     "Gospodine, daj mi iskreno srce. I kad ne osjećam tvoju blizinu, pomozi mi ostati vjeran.",
     "Provedi dvije minute u tišini bez traženja posebnog osjećaja.",
     "Tražim li istinu ili samo potvrdu svog mišljenja?",
-    "https://biblija.ks.hr/evandelje-po-mateju/21"
+    "https://biblija.ks.hr/evandelje-po-mateju/21",
+    "Sv. Ivan od Križa · spomendan",
+    "https://hilp.hr/liturgija-dana/ponedjeljak-14-12-2026/",
+    "Koje pitanje Isus postavlja svojim sugovornicima?"
   ],
   [
     "Reći i učiniti",
@@ -167,17 +215,23 @@ const days = [
     "Oče, oprosti mi kada obećavam, a ne činim. Daj mi milost obraćenja i ustrajnosti.",
     "Popravi jednu konkretnu pogrešku koju možeš popraviti.",
     "Gdje se moje riječi i postupci razilaze?",
-    "https://biblija.ks.hr/evandelje-po-mateju/21"
+    "https://biblija.ks.hr/evandelje-po-mateju/21",
+    "III. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/utorak-15-12-2026/",
+    "Koji sin na kraju izvršava očevu volju?"
   ],
   [
-    "I kad sumnjam",
+    "Tražiti odgovor",
     "Lk 7,18b–23",
-    "Ivan šalje učenike pitati Isusa je li on onaj koji ima doći. Isus upućuje na svoja djela.",
-    "Čak i Ivan, koji je naviještao Krista, postavlja pitanje. Sumnja ne mora biti kraj vjere; može postati početak dubljeg traženja. Isus ne odbacuje Ivanovo pitanje.",
+    "Ivanovi učenici pitaju Isusa je li on onaj koji ima doći. Isus ih upućuje na svoja djela.",
+    "Ivan Krstitelj iz zatvora šalje učenike Isusu s pitanjem o njegovu poslanju. Evanđelje nas ne upućuje da sudimo o Ivanovoj osobnoj vjeri, nego da poslušamo Isusov odgovor. I mi smijemo iznijeti svoja pitanja pred Krista i tražiti istinu.",
     "Isuse, vjerujem; pomozi mojoj nevjeri. Daj mi strpljenja kad ne razumijem i pokaži mi tragove svoga djelovanja.",
     "Pročitaj odlomak polako, a zatim izreci Bogu svoje pitanje.",
     "Što mi je u vjeri najteže prihvatiti?",
-    "https://biblija.ks.hr/evandelje-po-luki/7"
+    "https://biblija.ks.hr/evandelje-po-luki/7",
+    "III. tjedan došašća",
+    "https://hilp.hr/liturgija-dana/srijeda-16-12-2026/",
+    "Na što Isus upućuje Ivanove učenike?"
   ],
   [
     "O Mudrosti",
@@ -187,17 +241,23 @@ const days = [
     "O Mudrosti, dođi i nauči nas putu razboritosti. Isuse, pomozi mi vidjeti da i moja povijest može postati mjesto tvoje milosti.",
     "Pomoli se za članove svoje obitelji, žive i pokojne.",
     "Gdje u svojoj povijesti trebam Božju blizinu?",
-    "https://biblija.ks.hr/evandelje-po-mateju/1"
+    "https://biblija.ks.hr/evandelje-po-mateju/1",
+    "17. prosinca · O Mudrosti",
+    "https://hilp.hr/liturgija-dana/cetvrtak-17-12-2026/",
+    "Kako Matej povezuje Isusa s poviješću Izraela?"
   ],
   [
     "O Adonaju",
-    "Mt 1,18–25",
+    "Mt 1,18–24",
     "Josip prima anđelovu poruku i prihvaća Mariju i dijete Isusa.",
     "Josip se suočava s onim što nije planirao. Ne djeluje iz osvete niti ponižava Mariju. Njegova poslušnost Bogu očituje se u zaštiti i brizi. Vjera traži i odgovornost za drugoga.",
     "O Gospodine, dođi nas izbaviti. Sveti Josipe, moli za mene da postupam pravedno i blago.",
     "Ispuni jednu obvezu prema obitelji bez očekivanja pohvale.",
     "Kako postupam kada ne ide po mom planu?",
-    "https://biblija.ks.hr/evandelje-po-mateju/1"
+    "https://biblija.ks.hr/evandelje-po-mateju/1",
+    "18. prosinca · O Adonaju",
+    "https://hilp.hr/liturgija-dana/petak-18-12-2026/",
+    "Kako Josip postupa nakon anđelove poruke?"
   ],
   [
     "O Korijene Jišajev",
@@ -207,7 +267,10 @@ const days = [
     "O Korijene Jišajev, dođi nas osloboditi. Gospodine, čuvaj moju nadu i onda kada čekanje traje.",
     "Izmoli Očenaš za nakanu koju dugo nosiš.",
     "Mogu li se pouzdati u Boga i bez brzog odgovora?",
-    "https://biblija.ks.hr/evandelje-po-luki/1"
+    "https://biblija.ks.hr/evandelje-po-luki/1",
+    "19. prosinca · O Korijene Jišajev",
+    "https://hilp.hr/liturgija-dana/subota-19-12-2026/",
+    "Što anđeo govori o Ivanovu poslanju?"
   ],
   [
     "O Ključu Davidov",
@@ -217,7 +280,10 @@ const days = [
     "O Ključu Davidov, dođi i oslobodi nas. Isuse, otvori vrata moga srca; Marijo, moli za mene.",
     "Sudjeluj na nedjeljnoj misi i poslušaj evanđelje s posebnom pažnjom.",
     "Koja vrata u svom životu zatvaram pred Bogom?",
-    "https://biblija.ks.hr/evandelje-po-luki/1"
+    "https://biblija.ks.hr/evandelje-po-luki/1",
+    "IV. nedjelja došašća · O Ključu Davidov",
+    "https://hilp.hr/zivo-vrelo/otajstvo-i-zbilja/aktualno-otajstvo-i-zbilja/cetvrta-nedjelja-dosasca-2/",
+    "Koje obećanje anđeo daje Mariji?"
   ],
   [
     "O Istoče",
@@ -227,7 +293,10 @@ const days = [
     "O Istoče, sjaju vječne svjetlosti, dođi. Isuse, pomozi mi donijeti tvoju blizinu onima koji su sami.",
     "Nazovi ili posjeti stariju osobu, ako je to moguće i sigurno.",
     "Kome mogu danas pokloniti vrijeme?",
-    "https://biblija.ks.hr/evandelje-po-luki/1"
+    "https://biblija.ks.hr/evandelje-po-luki/1",
+    "21. prosinca · O Istoče",
+    "https://hilp.hr/liturgija-dana/ponedjeljak-21-12-2026/",
+    "Kako Elizabeta dočekuje Mariju?"
   ],
   [
     "O Kralju naroda",
@@ -237,7 +306,10 @@ const days = [
     "O Kralju naroda, dođi i spasi čovjeka. Gospodine, nauči me zahvalnosti i poštovanju svakog čovjeka.",
     "Iskreno pohvali nečiji uspjeh bez uspoređivanja.",
     "Kome zavidim i zašto?",
-    "https://biblija.ks.hr/evandelje-po-luki/1"
+    "https://biblija.ks.hr/evandelje-po-luki/1",
+    "22. prosinca · O Kralju naroda",
+    "https://hilp.hr/liturgija-dana/utorak-22-12-2026/",
+    "Što Marija govori o malenima i silnima?"
   ],
   [
     "O Emanuelu",
@@ -247,7 +319,10 @@ const days = [
     "O Emanuelu, dođi nas spasiti. Isuse, hvala ti što me tražiš; daj mi hrabrosti vratiti se tebi.",
     "Provjeri raspored ispovijedi u župi ili odvoji vrijeme za miran ispit savjesti.",
     "Što me sprječava da se vratim Kristu?",
-    "https://biblija.ks.hr/evandelje-po-luki/1"
+    "https://biblija.ks.hr/evandelje-po-luki/1",
+    "23. prosinca · O Emanuelu",
+    "https://hilp.hr/liturgija-dana/srijeda-23-12-2026/",
+    "Kako Zaharija i Elizabeta postupaju pri davanju imena?"
   ],
   [
     "Zora koja dolazi",
@@ -257,7 +332,10 @@ const days = [
     "Dođi, Gospodine Isuse. Rasvijetli ono što je u meni tamno. Daruj mir našim obiteljima i onima koji večeras nemaju doma.",
     "Pročitaj izvještaj o rođenju u Lk 2,1–20 i ponudi pomoć kod kuće.",
     "Što bih večeras želio donijeti Isusu?",
-    "https://biblija.ks.hr/evandelje-po-luki/1"
+    "https://biblija.ks.hr/evandelje-po-luki/1",
+    "Badnjak · jutarnja misa",
+    "https://hilp.hr/liturgija-dana/cetvrtak-24-12-2026/",
+    "Za što Zaharija zahvaljuje Bogu?"
   ],
   [
     "Riječ je tijelom postala",
@@ -267,6 +345,9 @@ const days = [
     "Isuse Kriste, hvala ti što si došao među nas. Primi moj život i daj mi milost da živim kao tvoje dijete. Ostani s nama.",
     "Sudjeluj na božićnoj misi ako možeš i čestitaj Božić nekome tko je sam.",
     "Kako mogu i nakon Božića ostati blizu Kristu?",
-    "https://biblija.ks.hr/evandelje-po-ivanu/1"
+    "https://biblija.ks.hr/evandelje-po-ivanu/1",
+    "Božić · danja misa",
+    "https://hilp.hr/liturgija-dana/petak-25-12-2026/",
+    "Što Ivan govori o Riječi koja je postala tijelom?"
   ]
 ];
