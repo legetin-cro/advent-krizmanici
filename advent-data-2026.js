@@ -130,14 +130,14 @@ const days = [
     "https://biblija.ks.hr/evandelje-po-mateju/11"
   ],
   [
-    "Prepoznati glas",
-    "Mt 17,10–13",
-    "Isus učenicima govori o Iliji, a oni razumiju da misli na Ivana Krstitelja.",
-    "Božje glasnike nije uvijek lako prepoznati. Danas, u vrijeme zimskih kvatri, Crkva nas poziva na molitvu i zahvalnost. Proroci nas uče da obraćenje nije samo osjećaj, nego povratak Bogu.",
-    "Gospodine, učini me spremnim čuti tvoju riječ i kad me izaziva. Hvala ti za svaki dar koji često zaboravim.",
-    "Pomoli se za ljude kojima je zima posebno teška.",
-    "Koju dobru opomenu možda ne želim čuti?",
-    "https://biblija.ks.hr/evandelje-po-mateju/17"
+    "Zahvalno srce",
+    "Lk 17,11–19",
+    "Od deset ozdravljenih samo se Samarijanac vraća zahvaliti Isusu.",
+    "U Hrvatskoj se danas slavi bogoslužje zimskih kvatri, u zahvalu za Božja dobročinstva. Isus ozdravlja desetoricu, ali samo se jedan vraća. Zahvalnost otvara oči za dar koji nije naša zasluga. Možda još nisi dobio ono za što moliš, a već imaš nešto za što možeš zahvaliti.",
+    "Gospodine, hvala ti za dobro koje često ne primjećujem. Nauči me prepoznati tvoje darove i biti zahvalan i u teškim danima.",
+    "Zahvali Bogu za tri konkretna dara i osobi koja ti je danas pomogla.",
+    "Koji Božji dar najčešće uzimam zdravo za gotovo?",
+    "https://biblija.ks.hr/evandelje-po-luki/17"
   ],
   [
     "Svjedok svjetla",
