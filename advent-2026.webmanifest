@@ -1,0 +1,19 @@
+{
+  "id": "./advent-2026.html",
+  "name": "Lux Animae – 5 minuta za Boga",
+  "short_name": "Lux Animae",
+  "lang": "hr",
+  "start_url": "./advent-2026.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#100e19",
+  "theme_color": "#211a32",
+  "icons": [
+    {
+      "src": "advent-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
